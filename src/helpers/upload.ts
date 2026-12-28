@@ -29,5 +29,5 @@ export function ensureUploadDir(): string {
 // Absolute so a frontend on another origin can use it straight as an image source.
 export function publicUploadUrl(req: Request, filename: string): string {
   const base = process.env.PUBLIC_BASE_URL || `${req.protocol}://${req.get('host')}`
-  return `${base.replace(/\/+$/, '')}/uploads/${filename}`
+  return `${base.endsWith('/') ? base.slice(0, -1) : base}/uploads/${filename}`
 }
