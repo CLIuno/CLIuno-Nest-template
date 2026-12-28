@@ -4,3 +4,11 @@ allowBuilds:
   bcrypt: true
   better-sqlite3: true
   unrs-resolver: true
+
+# Security floors for transitive packages whose parents still pin a vulnerable range.
+overrides:
+  # jest and @nestjs/cli (dev-only) pin the previous majors
+  glob: ^14.0.6
+  minimatch: ^11.0.8
+  # @nestjs/platform-express pins an exact multer
+  multer: ^2.5.0
