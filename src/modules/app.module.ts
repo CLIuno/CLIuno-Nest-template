@@ -21,9 +21,15 @@ import { Comment } from '../entities/comment.entity'
 import { Follow } from '../entities/follow.entity'
 import { BlacklistedToken } from '../entities/blacklistedToken.entity'
 
+function requireSecrets(env: Record<string, unknown>) {
+  const missing = ['JWT_SECRET_KEY', 'REFRESH_JWT_SECRET_KEY'].filter((name) => !env[name])
+  if (missing.length > 0) throw new Error(`Set ${missing.join(', ')} before starting the app`)
+  return env
+}
+
 @Module({
   imports: [
-    ConfigModule.forRoot({ isGlobal: true }),
+    ConfigModule.forRoot({ isGlobal: true, validate: requireSecrets }),
     TypeOrmModule.forRoot({
       type: 'better-sqlite3',
       database: 'database.sqlite',
