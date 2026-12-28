@@ -10,7 +10,7 @@ WORKDIR /app
 COPY package*.json ./
 
 # Copy pnpm-lock.yaml
-COPY pnpm-lock.yaml ./
+COPY pnpm-lock.yaml pnpm-workspace.yaml ./
 
 # Install dependencies
 RUN pnpm install
