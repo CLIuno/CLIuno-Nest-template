@@ -11,6 +11,9 @@ services:
     build:
       context: .
       dockerfile: Dockerfile 
+    environment:
+      JWT_SECRET_KEY: ${JWT_SECRET_KEY:?Set JWT_SECRET_KEY}
+      REFRESH_JWT_SECRET_KEY: ${REFRESH_JWT_SECRET_KEY:?Set REFRESH_JWT_SECRET_KEY}
     ports:
       - '3000:3000'  
 
