@@ -4,7 +4,7 @@ updates:
     directory: "/"
     schedule:
       interval: "weekly"
-    open-pull-requests-limit: 10
+    open-pull-requests-limit: 20
     groups:
       all-dependencies:
         patterns:
@@ -17,4 +17,7 @@ updates:
       - dependency-name: "typescript"
         update-types: ["version-update:semver-major"]
       - dependency-name: "@nestjs/*"
+        update-types: ["version-update:semver-major"]
+      # ts-loader 10 needs TypeScript 7
+      - dependency-name: "ts-loader"
         update-types: ["version-update:semver-major"]
