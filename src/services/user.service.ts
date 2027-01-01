@@ -5,14 +5,12 @@ import { plainToInstance } from 'class-transformer'
 
 import { User } from '../entities/user.entity'
 import { Post } from '../entities/post.entity'
-import { Role } from '../entities/role.entity'
 
 @Injectable()
 export class UserService {
   constructor(
     @InjectRepository(User) private readonly userRepository: Repository<User>,
     @InjectRepository(Post) private readonly postRepository: Repository<Post>,
-    @InjectRepository(Role) private readonly roleRepository: Repository<Role>,
   ) {}
 
   async getAll() {
