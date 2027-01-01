@@ -165,8 +165,8 @@ importers:
         specifier: ^29.4.16
         version: 29.4.16(@babel/core@7.29.21)(@jest/transform@30.5.2)(@jest/types@30.5.1)(babel-jest@30.5.2(@babel/core@7.29.21))(jest-util@30.5.1)(jest@30.5.2(@types/node@26.6.12)(ts-node@10.9.2(@types/node@26.6.12)(typescript@6.0.3)))(typescript@6.0.3)
       ts-loader:
-        specifier: ^10.0.0
-        version: 10.0.1(typescript@6.0.3)(webpack@5.106.2)
+        specifier: ^9.6.2
+        version: 9.6.2(typescript@6.0.3)(webpack@5.106.2)
       ts-node:
         specifier: ^10.9.2
         version: 10.9.2(@types/node@26.6.12)(typescript@6.0.3)
@@ -3231,10 +3231,6 @@ packages:
     resolution: {integrity: sha512-l3BikUxvPOcn5E74dZiq5BGsTb5yEwhaTSzccU6t4sDOH8NWJCstKO5QT2CvtFoK6F0saL7p9xHAqHOlCPJygA==}
     engines: {node: '>= 8'}
 
-  source-map@0.8.0:
-    resolution: {integrity: sha512-d8EqvL+k/SOXCreS/SUzg2ciyHqBBLcN/yuRjFsbvVhHTE2pgei7oAhmPM7kWFbkX6OSMQfUq4KbkF3au9lhYQ==}
-    engines: {node: '>= 12'}
-
   sprintf-js@1.0.3:
     resolution: {integrity: sha512-D9cPgkvLlV3t3IzL0D0YLvGA9Ahk4PcvVwUbN0dSGr1aP0Nrt4AEnTUbuGvquEC0mA64Gqt1fzirlRs5ibXx8g==}
 
@@ -3440,12 +3436,12 @@ packages:
       jest-util:
         optional: true
 
-  ts-loader@10.0.1:
-    resolution: {integrity: sha512-AnHEDOAE/bSUDAzfgSC9N430J27Zp0EQy2mn/3TPhzWKhmMn+RJrkvzJMLKTi0MtPFEU8QavvBxsdX+WPh4eHQ==}
-    engines: {node: '>=22.12.0'}
+  ts-loader@9.6.2:
+    resolution: {integrity: sha512-R4iuczmtgxvtuI556s+hTZ6/7Ee03VCAk/l/M8LY1OAsUgB7YydsCxkgq9D9pKRaD7GJqUi2u8fp9zZP/ufjKA==}
+    engines: {node: '>=12.0.0'}
     peerDependencies:
       loader-utils: '*'
-      typescript: '>=7.1.2 || >=7.2.0-0'
+      typescript: '*'
       webpack: ^4.0.0 || ^5.0.0
     peerDependenciesMeta:
       loader-utils:
@@ -7173,8 +7169,6 @@ snapshots:
 
   source-map@0.7.4: {}
 
-  source-map@0.8.0: {}
-
   sprintf-js@1.0.3: {}
 
   sql-highlight@6.1.0: {}
@@ -7335,11 +7329,11 @@ snapshots:
       babel-jest: 30.5.2(@babel/core@7.29.21)
       jest-util: 30.5.1
 
-  ts-loader@10.0.1(typescript@6.0.3)(webpack@5.106.2):
+  ts-loader@9.6.2(typescript@6.0.3)(webpack@5.106.2):
     dependencies:
-      picocolors: 1.1.1
+      chalk: 4.1.2
       picomatch: 4.0.7
-      source-map: 0.8.0
+      source-map: 0.7.4
       typescript: 6.0.3
       webpack: 5.106.2
 
