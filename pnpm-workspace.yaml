@@ -8,7 +8,7 @@ allowBuilds:
 # Security floors for transitive packages whose parents still pin a vulnerable range.
 overrides:
   # jest and @nestjs/cli (dev-only) pin the previous majors
-  'glob@>=10': ^14.0.6
+  'glob@>=10': ^15.0.14
   'minimatch@>=9': ^11.0.8
   # @nestjs/platform-express pins an exact multer
   multer: ^2.5.0
